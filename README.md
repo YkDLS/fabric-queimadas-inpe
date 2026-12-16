@@ -1,6 +1,6 @@
 # Focos de queimadas no Brasil (2025) com Microsoft Fabric
 
-Projeto de ponta a ponta no Microsoft Fabric: dados abertos do INPE entram em um Lakehouse, um notebook em PySpark faz o tratamento e um relatório no Power BI mostra onde e quando o fogo mais aparece.
+Estudo em um projeto de ponta a ponta no Microsoft Fabric: dados abertos do INPE entram em um Lakehouse, um notebook em PySpark faz o tratamento e um relatório no Power BI mostra onde e quando o fogo mais aparece.
 
 ## Fonte dos dados
 
@@ -37,12 +37,13 @@ Projeto de ponta a ponta no Microsoft Fabric: dados abertos do INPE entram em um
 - Ao sobrescrever uma tabela Delta com colunas novas, é preciso usar `overwriteSchema`.
 - Um modelo semântico lê direto do Lakehouse: colunas calculadas em DAX não funcionam, então o tratamento vai para o notebook.
 - Um mapa com mais de 100 mil pontos é o visual mais lento do relatório. O Performance Analyzer mostrou cerca de 3,5 s para o mapa contra cerca de 250 ms dos demais.
+- Utilização de DataLake dentro do Fabric com dados estruturados
 
-## Próximos passos
+## Melhorias Futuras para o projeto
 
 - Agendar a atualização automática com os arquivos mensais do INPE
 - Somar outros anos para ver a evolução da série histórica
-- Trocar o mapa de pontos por um mapa agrupado por estado ou município
+- Trocar o mapa de pontos por um mapa agrupado por estado ou município(Ajuda na latência do mapa
 
 ## Estrutura do repositório
 
